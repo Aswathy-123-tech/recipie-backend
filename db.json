@@ -1,0 +1,54 @@
+{
+  "recipies": [
+    {
+      "id": "f46b",
+      "name": "Spaghetti Carbonara",
+      "ingredients": [
+        "Spaghetti",
+        "Eggs",
+        "Parmesan Cheese",
+        "Bacon",
+        "Black Pepper"
+      ],
+      "instructions": [
+        "\"Boil spaghetti\",\n      \"Fry bacon until crisp\",\n      \"Beat eggs with parmesan\",\n      \"Mix spaghetti with bacon and egg mixture\",\n      \"Serve immediately with black pepper\""
+      ]
+    },
+    {
+      "id": "111f",
+      "name": "Pancakes",
+      "ingredients": [
+        "Flour\"",
+        " \"Milk\"",
+        " \"Eggs\"",
+        " \"Baking Powder\"",
+        " \"Sugar\"",
+        " \"Butter"
+      ],
+      "instructions": "\"Mix flour, baking powder, and sugar\",\n      \"Whisk in milk and eggs\",\n      \"Heat butter in a pan\",\n      \"Pour batter and cook until bubbles form\",\n      \"Flip and cook other side\",\n      \"Serve with syrup or toppings\""
+    },
+    {
+      "id": "dbc2",
+      "name": "Grilled Cheese Sandwich",
+      "ingredients": [
+        "Bread Slices\"",
+        " \"Cheddar Cheese\"",
+        " \"Butter"
+      ],
+      "instructions": " \"Butter the bread slices\",\n      \"Place cheese between slices\",\n      \"Grill on a pan until golden brown on both sides\",\n      \"Serve hot\""
+    },
+    {
+      "id": "ce70",
+      "name": "Caprese Salad",
+      "ingredients": [
+        "Flour",
+        " Milk",
+        " Egg",
+        " Sugar",
+        " Baking powder",
+        " Butter"
+      ],
+      "instructions": "Mix all ingredients into batter, cook on greased pan, serve with syrup"
+    }
+  ]
+}
